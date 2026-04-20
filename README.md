@@ -14,3 +14,8 @@ Car Price Predictor is an interactive web dashboard designed to estimate used ca
 * **Data Manipulation:** Pandas, NumPy
 * **Visualization:** Seaborn, Matplotlib
 
+## 🖥️ Interface Preview
+
+<img src="https://github.com/user-attachments/assets/a10f2108-8758-4abc-9982-d6a99b6cf495" width="100%" />
+<img src="https://github.com/user-attachments/assets/78a78579-4803-44dc-80dc-ecddb2bdb66c" width="100%" />
+<img src="https://github.com/user-attachments/assets/ee68902f-fa19-483d-919e-659ba73da231" width="100%" />
